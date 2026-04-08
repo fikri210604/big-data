@@ -1,7 +1,7 @@
 # Dataset Bencana Alam BNPB
 
 ## Deskripsi
-Dataset ini berisi data bencana alam yang terjadi di Indonesia dari tahun 2008 hingga 2025.
+Dataset ini berisi data bencana alam yang terjadi di Indonesia dari tahun 2008 hingga 2026.
 
 ## Sumber Data
 Data ini bersumber dari Badan Nasional Penanggulangan Bencana (BNPB).
